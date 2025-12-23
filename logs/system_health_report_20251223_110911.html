@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>系统健康检查报告 - 2025-12-23 11:09:11</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { background: #333; color: white; padding: 10px; }
+        .check-item { margin: 10px 0; padding: 10px; border: 1px solid #ddd; }
+        .pass { background: #d4edda; }
+        .fail { background: #f8d7da; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>系统健康检查报告</h1>
+        <p>生成时间: 2025-12-23 11:09:11</p>
+        <p>主机名: baota</p>
+    </div>
+<h2>系统概览</h2>
+<pre>
+ 11:09:11 up 2 days,  6:35,  3 users,  load average: 0.96, 1.22, 1.27
+</pre>
+<h2>磁盘使用情况</h2>
+<pre>
+Filesystem                        Size  Used Avail Use% Mounted on
+/dev/mapper/pve-vm--100--disk--0   32G  6.6G   24G  22% /
+none                              492K  4.0K  488K   1% /dev
+efivarfs                          192K   40K  148K  22% /sys/firmware/efi/efivars
+tmpfs                             7.7G     0  7.7G   0% /dev/shm
+tmpfs                             3.1G  3.5M  3.1G   1% /run
+tmpfs                             7.7G     0  7.7G   0% /tmp
+tmpfs                             5.0M     0  5.0M   0% /run/lock
+overlay                            32G  6.6G   24G  22% /var/lib/docker/rootfs/overlayfs/84578913e6e4501f7021d3d816a7ebce0c16ef2020437a58e8b8c6b57e655e50
+tmpfs                             1.6G  8.0K  1.6G   1% /run/user/0
+</pre>
+</body>
+</html>
